@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jump Ball Runner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hud">
+        <div>
+          <h1>Jump Ball Runner</h1>
+          <p>Run, jump, and dodge the blocks to reach the finish line.</p>
+        </div>
+        <div class="stats">
+          <span id="levelLabel">Level 1</span>
+          <button id="restartButton" type="button">Restart</button>
+        </div>
+      </header>
+
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+        <div id="overlay" class="overlay visible">
+          <h2 id="overlayTitle">Jump Ball Runner</h2>
+          <p id="overlayText">Press Space or ↑ to jump. Reach the glowing gate to beat the level.</p>
+          <button id="startButton" type="button">Start Game</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
